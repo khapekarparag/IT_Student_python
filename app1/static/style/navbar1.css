@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar Container */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #06296b, #2a4b82);
+    padding: 15px 40px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 80px;
+}
+
+/* Logo */
+nav h1 {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* Links */
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 12px;
+    font-size: 18px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover underline effect */
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00c2a8;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Search Box */
+nav form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Input */
+nav input[type="search"] {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    width: 500px;
+    height: 40px;
+    transition: 0.3s;
+}
+
+nav input[type="search"]:focus {
+    width: 220px;
+}
+
+/* Button */
+nav input[type="submit"] {
+    padding: 7px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffd5;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    height: 40px;
+    width: 90px;
+}
+
+nav input[type="submit"]:hover {
+    background: #00c2a8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    nav form {
+        width: 100%;
+        justify-content: center;
+    }
+
+    nav input[type="search"] {
+        width: 60%;
+    }
+}

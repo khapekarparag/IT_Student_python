@@ -1,0 +1,62 @@
+        /* Page background */
+body{
+    background:#f5f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form box */
+#form{
+    width:420px;
+    margin:60px auto;
+    padding:30px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+#form label{
+    font-weight:bold;
+    display:block;
+    margin-bottom:5px;
+    color:#333;
+}
+
+/* Inputs */
+#form input,
+#form select,
+#form textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+    font-size:14px;
+}
+
+/* Focus effect */
+/* form input:focus,
+form select:focus,
+form textarea:focus{
+    border-color:#2a5298;
+    box-shadow:0 0 5px rgba(42,82,152,0.3);
+} */
+
+/* Submit button */
+#form button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#2a5298;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Button hover */
+#form button:hover{
+    background:#1e3c72;
+}

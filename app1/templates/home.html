@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | IT School </title>
+    <link rel="stylesheet" href="{% static 'style/home.css' %}">
+</head>
+<body>
+
+<!-- Navbar -->
+{% include 'navbar.html' %}
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to iT</h1>
+        <p>Manage Student Admissions Easily & Efficiently</p>
+        <a href="{% url 'addData' %}" class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <h2>Our Features</h2>
+    <div class="feature-container">
+
+        <div class="card">
+            <h3>Student Admission</h3>
+            <p>Add new students with complete details quickly.</p>
+        </div>
+
+        <div class="card">
+            <h3>Manage Records</h3>
+            <p>Update, delete, and view student data easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>Search System</h3>
+            <p>Find students instantly using search.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about">
+    <h2>About iTpreneur</h2>
+    <p>
+        iTpreneur is a student management system designed to simplify
+        admission and record handling using modern web technologies.
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 iTpreneur | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'style/addData.css'  %}">
+    <title>Document</title>
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <form id="form" action="" method="post">
+        {% csrf_token %}
+        {% if error %}
+        <div>{{error}}</div>
+        {% endif %}
+        <label for=""> First Name <input type="text" name="firstname" id=""> </label><br><br>
+        <label for="">Last Name <input type="text" name="lastname" id=""></label><br><br>
+        <label for="">User Name <input type="text" name="username" id=""></label><br><br>
+        <label for="">Password <input type="password" name="password" id=""></label><br><br>
+        <label for="">Email  <input type="email" name="email" id=""></label><br><br>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

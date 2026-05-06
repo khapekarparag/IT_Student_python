@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'style/login1.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    {% include  'navbar.html' %}
+    <form action="" method="post" id="form" >
+        {% csrf_token %}
+        {% if messages %}
+        {% for m in messages %}
+            <p>{{m}}</p>
+        {% endfor %}
+        {% endif %}
+        <label for="">Username:- <input type="text" name="username" id=""></label><br><br>
+        <label for="">Password:- <input type="password" name="password" id=""></label><br><br>
+        <button type="submit">Login</button>
+
+        <a href="{% url 'forgotPassword' %}">Forgot Password</a>
+    </form>
+</body>
+</html>
+

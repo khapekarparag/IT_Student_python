@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'style/showData.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+        <div id="container">
+                {% for s in stud %}
+                <div id="card">
+                    <img src="{{s.image.url}}" alt="">
+                    <h2>{{s.name}}</h2>
+                    <h3>{{s.course}}</h3>
+                    <a href="{% url 'deleteData' s.id %}"><button>Delete</button></a>
+                    <a href="{% url 'updatedata' s.id %}"><button>Update</button></a>
+                    
+                </div>
+                {% endfor %}
+        </div>
+</body>
+</html>
